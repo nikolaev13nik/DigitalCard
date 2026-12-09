@@ -89,7 +89,7 @@
         "One trace id follows each request from the HTTP call through Kafka to the email (Micrometer Tracing), with structured JSON logs on GKE.",
         "React SPA served by nginx behind a Kubernetes ingress.",
         "Helm chart per service, deployed to Google Kubernetes Engine with TLS from cert-manager and Let's Encrypt; Docker Compose and k3s for local development.",
-        "GitOps with Argo CD on the local k3s cluster (auto-sync, pruning, self-healing); CI on GitHub Actions with an 85% test-coverage gate and images published to GitHub Container Registry."
+        "GitOps with Argo CD on the local k3s cluster (auto-sync, pruning, self-healing); CI on GitHub Actions and images published to GitHub Container Registry."
       ],
       "tech": ["Java", "Spring Boot", "Spring Security", "Spring Data JPA", "Flyway", "PostgreSQL", "Micrometer Tracing", "Apache Kafka", "JWT", "OpenAPI/Swagger", "React", "Docker", "Kubernetes", "Helm", "Argo CD (GitOps)", "Google Cloud (GKE)", "Claude API", "CI/CD", "Git", "GitHub", "Microservices", "Event-Driven Architecture", "REST", "JPQL"],
       "demo": { "label": "Live demo", "url": "https://nik-attendance-app.duckdns.org/" },
